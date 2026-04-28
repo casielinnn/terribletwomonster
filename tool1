@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-N8VL4XS');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>測你家孩子是哪一種小怪獸？</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F05091',
+                        secondary: '#FAA0BE',
+                        tertiary: '#FFCDE1',
+                    },
+                    animation: {
+                        'bounce-slow': 'bounce 3s infinite',
+                        'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'fade-in': 'fadeIn 0.6s ease-out forwards',
+                        'slide-up': 'slideUp 0.5s ease-out forwards',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- html2canvas for screenshot feature -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <!-- Phosphor Icons for UI elements -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f3f4f6; /* Gray background for outside the iframe */
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+        #app-container {
+            width: 100%;
+            max-width: 480px; /* Mobile optimal width */
+            margin: 0 auto;
+            background-color: #fff;
+            min-height: 100dvh;
+            position: relative;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            overflow-x: hidden;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .option-btn {
+            transition: all 0.2s ease;
+        }
+        .option-btn:active {
+            transform: scale(0.98);
+            background-color: #FFCDE1;
+        }
+        /* Card Background Pattern */
+        .card-pattern {
+            background-image: radial-gradient(#FAA0BE 2px, transparent 2px);
+            background-size: 20px 20px;
+            background-color: #FFFCFD;
+        }
+    </style>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N8VL4XS"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <div id="app-container" class="flex flex-col">
+        <!-- Dynamic Content Area -->
+        <div id="content-area" class="flex-grow flex flex-col items-center justify-center p-6 relative w-full h-full">
+            <!-- Rendered by JS -->
+        </div>
+
+        <!-- Sticky Footer Branding -->
+        <div class="w-full text-center py-4 bg-white/90 backdrop-blur text-xs text-gray-500 flex flex-col items-center justify-center border-t border-tertiary/30 mt-auto">
+            <div class="flex items-center gap-2 mb-1">
+                <img src="https://premium-cdn.parenting.com.tw/files/upload/author-avatars/01JDRTYBQYZ4N4569H5P8YSZ2Z.png" alt="親子天下 Logo" class="h-6 w-auto object-contain rounded-full border border-gray-200">
+                <span class="font-medium text-gray-700">親子天下會員經營與訂閱中心</span>
+            </div>
+            <a href="https://premium.parenting.com.tw/" target="_blank" class="text-primary hover:text-primary/80 transition-colors">premium.parenting.com.tw</a>
+        </div>
+    </div>
+
+    <script>
+        // --- Data Definitions ---
+        const questions = [
+            {
+                q: "1. 準備出門穿鞋子時，他的反應是？",
+                options: [
+                    { text: "狂喊「不要出門！」拒絕。", type: "no" },
+                    { text: "拿著鞋跑滿場，給你追。", type: "energy" },
+                    { text: "搶去自己穿，穿反還生氣。", type: "myself" },
+                    { text: "乖乖坐好，等你幫忙穿。", type: "angel" }
+                ]
+            },
+            {
+                q: "2. 點心餅乾不小心斷成兩半時？",
+                options: [
+                    { text: "氣呼呼大喊：「不吃了！」", type: "no" },
+                    { text: "把碎餅乾當雪花撒滿地。", type: "energy" },
+                    { text: "堅持要「自己」把它黏回去。", type: "myself" },
+                    { text: "說「沒關係」並開心吃掉。", type: "angel" }
+                ]
+            },
+            {
+                q: "3. 準備收玩具，「時間到了」的時候？",
+                options: [
+                    { text: "大聲抗議：「還要玩！」", type: "no" },
+                    { text: "裝沒聽到，跑去玩別的。", type: "energy" },
+                    { text: "堅持自己用極慢速度收。", type: "myself" },
+                    { text: "主動幫忙把玩具放回箱子。", type: "angel" }
+                ]
+            },
+            {
+                q: "4. 到了該睡覺的熄燈時間？",
+                options: [
+                    { text: "瘋狂跳針：「不要睡覺！」", type: "no" },
+                    { text: "在床上翻滾跳躍當彈跳床。", type: "energy" },
+                    { text: "堅持自己特有的鋪床儀式。", type: "myself" },
+                    { text: "抱著小被被，安靜閉上眼。", type: "angel" }
+                ]
+            },
+            {
+                q: "5. 準備要坐上推車或安全座椅時？",
+                options: [
+                    { text: "死抓著邊緣，喊「不要坐！」", type: "no" },
+                    { text: "扭來扭去，不肯乖乖坐正。", type: "energy" },
+                    { text: "堅持自己扣，扣不到又生氣。", type: "myself" },
+                    { text: "乖乖坐好，讓你輕鬆扣緊。", type: "angel" }
+                ]
+            }
+        ];
+
+        const monsters = {
+            "no": {
+                name: "【跳針不要不要獸】",
+                image: "https://i.ibb.co/Zp8qZbyq/image.png",
+                specialMove: "萬事皆「不要」，把 NO 當作口頭禪的防禦大師。",
+                weakness: "避開「好不好」的是非題，改給「A或B」的選擇題。",
+                cute: "正值自我意識萌芽期，未來絕對是有主見的小霸王。",
+                color: "text-red-500",
+                bg: "bg-red-100",
+                courseCopy: "面對狂說「不要」的孩子，硬碰硬只會兩敗俱傷。這堂課教你用正向教養建立界線，化解每一場親子角力！",
+                recTag: "專屬教養進修推薦",
+                recImage: "https://i.ibb.co/wZL7bKYR/image.jpg",
+                recTitle: "SEL正向教養：<br>安定教養＋情緒教養雙課組合",
+                recSubtitle: "親職教育專家羅寶鴻 ✕ 臨床心理師駱郁芬",
+                recCtaText: "點擊享雙課優惠",
+                recLink: "https://learning.parenting.com.tw/plans/selandpositiveparenting"
+            },
+            "energy": {
+                name: "【脫韁野馬衝刺獸】",
+                image: "https://i.ibb.co/LDdq22c9/image.png",
+                specialMove: "裝載無限核能，隨時準備百米衝刺。",
+                weakness: "白天需大量大肌肉活動徹底放電；外出務必牽緊。",
+                cute: "對世界充滿100%的熱情與好奇心，生命力旺盛。",
+                color: "text-yellow-500",
+                bg: "bg-yellow-100",
+                courseCopy: "家有無限體力的野馬寶寶？我們為您準備了全台精選的親子體驗活動！快帶孩子出遊盡情奔跑、徹底放電，晚上保證秒睡不夜醒！",
+                recTag: "親子週末放電推薦",
+                recImage: "https://i.ibb.co/DDNL8L0v/2-bn.png",
+                recTitle: "親子天下 Fun Life：<br>全台最優質親子體驗",
+                recSubtitle: "親子出遊神器 ✕ 週末放電首選",
+                recCtaText: "點我看免費票券",
+                recLink: "https://premium.parenting.com.tw/ticketlist"
+            },
+            "myself": {
+                name: "【堅持自己來大師】",
+                image: "https://i.ibb.co/ch2spdkt/image.png",
+                specialMove: "高喊「我自己用！」，然後耗費十倍時間弄得一團糟。",
+                weakness: "提早出門留足時間給他「練習」，準備可搞砸的替代方案。",
+                cute: "為了長大獨立而努力不懈，氣呼呼的小臉蛋最迷人。",
+                color: "text-green-600",
+                bg: "bg-green-100",
+                courseCopy: "孩子受挫崩潰時，正是培養情緒韌性的好時機。教你如何給予安定力量，接住他的挫折感！",
+                recTag: "專屬教養進修推薦",
+                recImage: "https://i.ibb.co/wZL7bKYR/image.jpg",
+                recTitle: "SEL正向教養：<br>安定教養＋情緒教養雙課組合",
+                recSubtitle: "親職教育專家羅寶鴻 ✕ 臨床心理師駱郁芬",
+                recCtaText: "點擊享雙課優惠",
+                recLink: "https://learning.parenting.com.tw/plans/selandpositiveparenting"
+            },
+            "angel": {
+                name: "【溫暖貼心小天使】",
+                image: "https://i.ibb.co/Z1K51CpN/image.png",
+                specialMove: "極度隨和配合，用甜美乖巧的笑容瞬間融化大人的心。",
+                weakness: "太乖巧有時會隱藏真實需求，爸媽可多引導他表達意見。",
+                cute: "內心柔軟細膩，總是能敏銳察覺大人的情緒並給予安慰。",
+                color: "text-blue-500",
+                bg: "bg-blue-100",
+                courseCopy: "天使寶寶也需要被接住！引導孩子健康表達真實需求，建立真正的內在安全感與情緒防護網。",
+                recTag: "專屬教養進修推薦",
+                recImage: "https://i.ibb.co/wZL7bKYR/image.jpg",
+                recTitle: "SEL正向教養：<br>安定教養＋情緒教養雙課組合",
+                recSubtitle: "親職教育專家羅寶鴻 ✕ 臨床心理師駱郁芬",
+                recCtaText: "點擊享雙課優惠",
+                recLink: "https://learning.parenting.com.tw/plans/selandpositiveparenting"
+            }
+        };
+
+        // --- State Variables ---
+        let currentStep = -1; // -1: Start, 0-4: Questions, 5: Loading, 6: Result
+        let scores = { no: 0, energy: 0, myself: 0, angel: 0 };
+        let answerHistory = [];
+        let finalResultType = "";
+
+        // --- DOM Elements ---
+        const contentArea = document.getElementById('content-area');
+
+        // --- Core Functions ---
+        function init() {
+            renderStart();
+        }
+
+        function renderStart() {
+            contentArea.innerHTML = `
+                <!-- Decorative animated background specifically for start page -->
+                <div class="absolute inset-0 z-0 overflow-hidden bg-gradient-to-b from-[#FFF0F5] to-white rounded-b-[40px]">
+                    <div class="absolute top-[-10%] left-[-20%] w-64 h-64 bg-tertiary rounded-full mix-blend-multiply filter blur-[50px] opacity-70 animate-pulse"></div>
+                    <div class="absolute top-[20%] right-[-10%] w-48 h-48 bg-secondary rounded-full mix-blend-multiply filter blur-[40px] opacity-60 animate-pulse" style="animation-delay: 2s;"></div>
+                    <div class="absolute bottom-[10%] left-[10%] w-56 h-56 bg-primary rounded-full mix-blend-multiply filter blur-[60px] opacity-15 animate-pulse" style="animation-delay: 4s;"></div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="relative z-10 w-full h-full flex flex-col items-center justify-center px-2 py-4">
+                    <div class="text-center animate-fade-in flex flex-col items-center w-full max-w-[340px]">
+                        
+                        <!-- Floating Monsters Illustration -->
+                        <div class="relative w-40 h-40 mb-6 flex justify-center items-center mt-4">
+                            <!-- Inner circle background -->
+                            <div class="absolute inset-0 bg-white rounded-full shadow-[0_8px_30px_rgb(240,80,145,0.15)] border-4 border-white"></div>
+                            <div class="text-[64px] z-10 animate-bounce-slow">👾</div>
+                        </div>
+
+                        <!-- Badge -->
+                        <div class="inline-flex items-center gap-1 bg-white text-primary border border-primary/20 text-[11px] font-bold px-3 py-1 rounded-full mb-4 tracking-widest shadow-sm">
+                            <i class="ph-fill ph-sparkle"></i> 親子天下專屬測驗
+                        </div>
+
+                        <!-- Title -->
+                        <h1 class="text-[28px] leading-[1.3] font-black text-gray-800 mb-5 tracking-wide">
+                            測你家孩子是<br>
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-[#ff7aab]">哪一種小怪獸？</span>
+                        </h1>
+                        
+                        <!-- Description Card -->
+                        <div class="bg-white/80 backdrop-blur-sm border border-white shadow-[0_4px_20px_rgb(0,0,0,0.04)] rounded-2xl p-5 mb-8 w-full relative">
+                            <div class="absolute -top-3 -right-2 text-2xl rotate-12 drop-shadow-sm">✨</div>
+                            <p class="text-gray-600 text-[14px] leading-relaxed font-medium">
+                                每天都在崩潰邊緣？<br>
+                                透過 5 個日常小情境，<br>
+                                解密寶貝的專屬<span class="text-primary font-bold">「怪獸圖鑑」</span>！<br>
+                                找出陪伴他們的終極教養解方😎
+                            </p>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <button onclick="startQuiz()" class="w-full relative group cursor-pointer mb-3">
+                            <!-- Glow effect -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-full blur opacity-40 group-hover:opacity-70 transition duration-300"></div>
+                            <!-- Button body -->
+                            <div class="relative w-full bg-gradient-to-r from-primary to-[#ff6b9e] text-white font-bold py-4 px-8 rounded-full shadow-lg transition-all transform group-active:scale-95 text-[17px] flex justify-center items-center gap-2 border border-white/20">
+                                <span class="tracking-widest">開始鑑定</span>
+                                <i class="ph-bold ph-arrow-right text-xl group-hover:translate-x-1 transition-transform"></i>
+                            </div>
+                        </button>
+                        
+                        <!-- Social Proof -->
+                        <div class="flex items-center justify-center gap-2 text-xs text-gray-400 font-medium">
+                            <div class="flex -space-x-2">
+                                <div class="w-5 h-5 rounded-full bg-blue-100 border border-white flex items-center justify-center text-[10px]">👩</div>
+                                <div class="w-5 h-5 rounded-full bg-green-100 border border-white flex items-center justify-center text-[10px]">👨</div>
+                                <div class="w-5 h-5 rounded-full bg-yellow-100 border border-white flex items-center justify-center text-[10px]">👵</div>
+                            </div>
+                            <span>已有 100+ 位爸媽完成測驗</span>
+                        </div>
+
+                    </div>
+                </div>
+            `;
+        }
+
+        function startQuiz() {
+            currentStep = 0;
+            scores = { no: 0, energy: 0, myself: 0, angel: 0 };
+            answerHistory = [];
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            const qData = questions[currentStep];
+            
+            // Randomize options to avoid pattern guessing
+            const shuffledOptions = [...qData.options].sort(() => Math.random() - 0.5);
+
+            let optionsHtml = shuffledOptions.map(opt => `
+                <button onclick="handleAnswer('${opt.type}')" 
+                    class="option-btn w-full text-left bg-white border-2 border-tertiary hover:border-primary text-gray-700 font-medium py-3 px-5 rounded-2xl shadow-sm mb-3 text-[15px] leading-relaxed flex items-center justify-between group">
+                    <span>${opt.text}</span>
+                    <i class="ph-bold ph-check text-white group-hover:text-primary transition-colors"></i>
+                </button>
+            `).join('');
+
+            contentArea.innerHTML = `
+                <div class="w-full animate-slide-up flex flex-col h-full justify-start pt-4">
+                    <div class="flex justify-between items-end mb-2 px-1">
+                        <button onclick="previousQuestion()" class="text-gray-400 hover:text-primary flex items-center gap-1 text-sm font-bold transition-colors cursor-pointer">
+                            <i class="ph-bold ph-caret-left"></i> 上一題
+                        </button>
+                        <div class="text-primary font-bold text-sm tracking-widest">QUESTION ${currentStep + 1} / ${questions.length}</div>
+                    </div>
+                    <!-- Progress bar -->
+                    <div class="w-full bg-tertiary/50 rounded-full h-2 mb-6">
+                        <div class="bg-primary h-2 rounded-full transition-all duration-300" style="width: ${(currentStep / questions.length) * 100}%"></div>
+                    </div>
+                    
+                    <div class="text-xl font-bold text-gray-800 mb-6 leading-relaxed">${qData.q}</div>
+                    
+                    <div class="flex-grow flex flex-col justify-start w-full hide-scrollbar overflow-y-auto pb-8">
+                        ${optionsHtml}
+                    </div>
+                </div>
+            `;
+        }
+
+        function handleAnswer(type) {
+            answerHistory.push(type);
+            scores[type]++;
+            currentStep++;
+            
+            if (currentStep < questions.length) {
+                renderQuestion();
+            } else {
+                calculateResult();
+            }
+        }
+
+        function previousQuestion() {
+            if (currentStep > 0) {
+                const lastAnswer = answerHistory.pop();
+                if (lastAnswer) {
+                    scores[lastAnswer]--;
+                }
+                currentStep--;
+                renderQuestion();
+            } else if (currentStep === 0) {
+                init();
+            }
+        }
+
+        function calculateResult() {
+            // Find the highest score
+            let maxScore = -1;
+            let resultType = "angel"; // default fallback
+            
+            // Handle ties by picking the first max found
+            for (const [type, score] of Object.entries(scores)) {
+                if (score > maxScore) {
+                    maxScore = score;
+                    resultType = type;
+                }
+            }
+            
+            finalResultType = resultType;
+            renderLoading();
+        }
+
+        function renderLoading() {
+            contentArea.innerHTML = `
+                <div class="text-center flex flex-col items-center justify-center h-full animate-fade-in">
+                    <i class="ph-duotone ph-magnifying-glass-plus text-primary text-6xl animate-pulse-fast mb-4"></i>
+                    <div class="text-lg font-bold text-gray-700 tracking-wider">正在比對怪獸圖鑑資料庫...</div>
+                    <div class="text-sm text-gray-500 mt-2">分析行為特徵中🔍</div>
+                </div>
+            `;
+            
+            // Simulate processing time
+            setTimeout(() => {
+                renderResult();
+            }, 1800);
+        }
+
+        function renderResult() {
+            const monster = monsters[finalResultType];
+            
+            // 觸發 GTM 自訂事件
+            if (window.dataLayer) {
+                window.dataLayer.push({
+                    'event': 'ai tool_success',
+                    'monster_type': monster.name
+                });
+                console.log("GTM Event pushed: ai tool_success");
+            }
+
+            contentArea.innerHTML = `
+                <div class="w-full flex flex-col items-center animate-fade-in w-full pb-8 pt-4">
+                    
+                    <!-- Result Card (Target for Screenshot) -->
+                    <div id="result-card" class="bg-white rounded-3xl overflow-hidden w-full max-w-[340px] shadow-[0_10px_40px_-15px_rgba(240,80,145,0.4)] border-4 border-primary relative flex flex-col">
+                        <!-- Header -->
+                        <div class="bg-primary text-white text-center py-2 font-bold tracking-widest text-sm flex items-center justify-center gap-2">
+                            <i class="ph-fill ph-star"></i> 專屬怪獸圖鑑卡 <i class="ph-fill ph-star"></i>
+                        </div>
+                        
+                        <!-- Content -->
+                        <div class="card-pattern p-6 flex-grow flex flex-col items-center">
+                            <div class="w-24 h-24 rounded-full ${monster.bg} flex items-center justify-center text-5xl mb-4 border-4 border-white shadow-lg z-10 relative overflow-hidden">
+                                ${monster.image ? `<img src="${monster.image}" alt="${monster.name}" class="w-full h-full object-contain bg-white scale-110">` : monster.icon}
+                            </div>
+                            
+                            <div class="text-xl font-black text-gray-800 mb-1 text-center w-full">${monster.name}</div>
+                            
+                            <div class="bg-white/80 backdrop-blur rounded-xl p-4 mt-4 w-full border border-tertiary shadow-sm text-left">
+                                <div class="mb-3">
+                                    <div class="text-xs text-primary font-bold flex items-center gap-1 mb-1"><i class="ph-fill ph-sword"></i> 招牌絕招</div>
+                                    <div class="text-[13px] text-gray-700 leading-relaxed font-medium">${monster.specialMove}</div>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="text-xs text-blue-500 font-bold flex items-center gap-1 mb-1"><i class="ph-fill ph-shield-check"></i> 教養解方</div>
+                                    <div class="text-[13px] text-gray-700 leading-relaxed font-medium">${monster.weakness}</div>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-orange-400 font-bold flex items-center gap-1 mb-1"><i class="ph-fill ph-heart"></i> 可愛之處</div>
+                                    <div class="text-[13px] text-gray-700 leading-relaxed font-medium">${monster.cute}</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Card Footer -->
+                        <div class="bg-gray-50 py-2 px-4 text-[10px] text-gray-400 text-center border-t border-gray-100 flex justify-between items-center">
+                            <span>測測你的孩子是哪種小怪獸</span>
+                            <img src="Premium LOGO.png" onerror="this.onerror=null; this.src='https://premium-cdn.parenting.com.tw/files/upload/author-avatars/01JDRTYBQYZ4N4569H5P8YSZ2Z.png';" alt="親子天下 Premium" class="h-4 w-auto object-contain">
+                        </div>
+                    </div>
+
+                    <!-- Course Recommendation Block (Dynamic) -->
+                    <div class="w-full max-w-[340px] bg-gradient-to-br from-[#FFF0F5] to-white border border-primary/20 rounded-2xl p-4 mt-5 shadow-sm flex flex-col items-center">
+                        <div class="text-[11px] font-bold text-primary mb-2 flex items-center gap-1 tracking-widest"><i class="ph-fill ph-book-open"></i> ${monster.recTag}</div>
+                        
+                        <!-- 推薦 Banner 圖 -->
+                        <img src="${monster.recImage}" onerror="this.onerror=null; this.src='${monster.recImage.replace('.jpg','.png')}';" alt="${monster.recTitle.replace(/<[^>]+>/g, '')}" class="w-11/12 mx-auto h-auto object-contain rounded-lg mb-3 shadow-sm border border-gray-100">
+                        
+                        <!-- 深粉色標題 -->
+                        <div class="text-[15px] font-black text-[#D81B60] mb-1 text-center leading-snug">${monster.recTitle}</div>
+                        
+                        <!-- 專家名稱 / 副標題 -->
+                        <div class="text-[12px] font-bold text-gray-500 mb-2 text-center">${monster.recSubtitle}</div>
+                        
+                        <!-- 客製化推薦文案 -->
+                        <p class="text-[13px] text-gray-600 mb-4 text-center leading-relaxed font-medium">
+                            ${monster.courseCopy}
+                        </p>
+                        
+                        <a href="${monster.recLink}" target="_blank" class="w-full bg-primary/10 hover:bg-primary/20 text-primary font-bold py-2.5 px-4 rounded-xl text-[14px] transition-colors flex items-center justify-center gap-1.5 border border-primary/20 active:scale-[0.98]">
+                            ${monster.recCtaText} <i class="ph-bold ph-caret-right text-lg"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Action Buttons -->
+                    <div class="flex gap-3 mt-5 w-full max-w-[340px]" id="action-buttons">
+                        <!-- 將儲存按鈕改為次要顏色 -->
+                        <button onclick="downloadCard()" class="flex-1 bg-secondary text-white py-3 rounded-full font-bold flex justify-center items-center gap-2 hover:bg-secondary/90 active:scale-95 transition-all shadow-md">
+                            <i class="ph-bold ph-download-simple text-lg"></i> 儲存圖鑑
+                        </button>
+                        <!-- 將分享按鈕改為最顯眼的漸層亮粉色與發暈陰影 -->
+                        <button onclick="showShareModal()" class="flex-1 bg-gradient-to-r from-[#F05091] to-[#ff4785] text-white py-3 rounded-full font-bold flex justify-center items-center gap-2 hover:opacity-90 active:scale-95 transition-all shadow-[0_4px_15px_rgba(240,80,145,0.4)]">
+                            <i class="ph-bold ph-share-network text-lg"></i> 分享結果
+                        </button>
+                    </div>
+                    
+                    <button onclick="init()" class="mt-5 text-sm text-gray-400 underline underline-offset-4 hover:text-gray-600 transition-colors">
+                        重新測驗
+                    </button>
+                </div>
+            `;
+        }
+
+        async function downloadCard() {
+            const card = document.getElementById('result-card');
+            const btns = document.getElementById('action-buttons');
+            
+            // Visual feedback
+            const originalBtnHtml = btns.innerHTML;
+            btns.innerHTML = `<div class="w-full text-center text-primary font-bold py-3"><i class="ph-bold ph-spinner animate-spin inline-block"></i> 正在產生圖片...</div>`;
+
+            try {
+                // Wait a bit to ensure fonts/layout are ready
+                await new Promise(r => setTimeout(r, 100));
+                
+                const canvas = await html2canvas(card, {
+                    scale: 2, // High resolution
+                    useCORS: true,
+                    backgroundColor: null
+                });
+                
+                const image = canvas.toDataURL("image/png");
+                
+                // Create download link
+                const link = document.createElement('a');
+                link.download = `小怪獸圖鑑-${finalResultType}.png`;
+                link.href = image;
+                link.click();
+                
+            } catch (err) {
+                console.error("Screenshot failed:", err);
+                alert("圖片儲存失敗，請嘗試直接截圖畫面喔！");
+            } finally {
+                // Restore buttons
+                btns.innerHTML = originalBtnHtml;
+            }
+        }
+
+        // --- Share Functions ---
+        
+        const SHARE_URL = "https://site.parenting.com.tw/home/terribletwo-2095";
+        const SHARE_TEXT = "測你家孩子是哪一種小怪獸？⏩ " + SHARE_URL;
+
+        function showShareModal() {
+            const monster = monsters[finalResultType];
+            
+            const modalHtml = `
+                <div id="share-modal" class="fixed inset-0 z-50 flex items-end justify-center bg-black/60 transition-opacity animate-fade-in" onclick="hideShareModal(event)">
+                    <div class="bg-white w-full max-w-[480px] rounded-t-3xl p-6 pt-8 flex flex-col gap-2 animate-slide-up relative" onclick="event.stopPropagation()">
+                        <!-- Close handle -->
+                        <div class="absolute top-3 left-1/2 -translate-x-1/2 w-12 h-1.5 bg-gray-300 rounded-full cursor-pointer" onclick="hideShareModal()"></div>
+                        
+                        <!-- X Close Button (右上角打叉按鈕) -->
+                        <button onclick="hideShareModal()" class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-500 rounded-full hover:bg-gray-200 hover:text-gray-700 transition-colors z-10">
+                            <i class="ph-bold ph-x text-lg"></i>
+                        </button>
+
+                        <!-- Summary Card (Mini version of result card) -->
+                        <div class="bg-white rounded-2xl overflow-hidden w-full max-w-[260px] mx-auto shadow-md border-2 border-primary relative flex flex-col mb-2 mt-2">
+                            <div class="bg-primary text-white text-center py-1.5 font-bold tracking-widest text-[11px] flex items-center justify-center gap-1">
+                                <i class="ph-fill ph-star"></i> 專屬怪獸圖鑑卡 <i class="ph-fill ph-star"></i>
+                            </div>
+                            <div class="card-pattern p-4 flex-grow flex flex-col items-center">
+                                <div class="w-16 h-16 rounded-full ${monster.bg} flex items-center justify-center text-3xl mb-2 border-2 border-white shadow-sm z-10 relative overflow-hidden">
+                                     ${monster.image ? `<img src="${monster.image}" class="w-full h-full object-contain bg-white scale-110">` : monster.icon}
+                                </div>
+                                <div class="text-[17px] font-black text-gray-800 mb-1 text-center w-full">${monster.name}</div>
+                                
+                                <div class="bg-white/80 backdrop-blur rounded-xl p-3 mt-2 w-full border border-tertiary shadow-sm text-left space-y-2.5">
+                                    <div>
+                                        <div class="text-[11px] text-primary font-bold flex items-center gap-1 mb-0.5"><i class="ph-fill ph-sword"></i> 招牌絕招</div>
+                                        <div class="text-[12px] text-gray-700 leading-snug font-medium">${monster.specialMove}</div>
+                                    </div>
+                                    <div>
+                                        <div class="text-[11px] text-blue-500 font-bold flex items-center gap-1 mb-0.5"><i class="ph-fill ph-shield-check"></i> 教養解方</div>
+                                        <div class="text-[12px] text-gray-700 leading-snug font-medium">${monster.weakness}</div>
+                                    </div>
+                                    <div>
+                                        <div class="text-[11px] text-orange-400 font-bold flex items-center gap-1 mb-0.5"><i class="ph-fill ph-heart"></i> 可愛之處</div>
+                                        <div class="text-[12px] text-gray-700 leading-snug font-medium">${monster.cute}</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Share Buttons (Removed IG, Centered and Spaced) -->
+                        <div class="flex justify-center items-center gap-6 px-1 py-4">
+                            <!-- Copy Link -->
+                            <button onclick="copyShareText()" class="flex flex-col items-center gap-2 group">
+                                <div class="w-[56px] h-[56px] bg-gray-100 rounded-[16px] flex items-center justify-center group-hover:bg-gray-200 transition shadow-sm">
+                                    <svg class="w-7 h-7 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg>
+                                </div>
+                                <span class="text-xs font-bold text-gray-700">複製連結</span>
+                            </button>
+                            
+                            <!-- Facebook -->
+                            <button onclick="shareToFB()" class="flex flex-col items-center gap-2 group">
+                                <div class="w-[56px] h-[56px] bg-[#1877F2] rounded-[16px] flex items-center justify-center group-hover:bg-[#166fe5] transition shadow-sm">
+                                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                                </div>
+                                <span class="text-xs font-bold text-gray-700">Facebook</span>
+                            </button>
+                            
+                            <!-- LINE -->
+                            <button onclick="shareToLine()" class="flex flex-col items-center gap-2 group">
+                                <div class="w-[56px] h-[56px] bg-[#00C300] rounded-[16px] flex items-center justify-center group-hover:bg-[#00b300] transition shadow-sm">
+                                    <!-- Updated cleaner LINE SVG icon -->
+                                    <svg class="w-9 h-9 text-white" viewBox="0 0 44 44" fill="currentColor"><path d="M43.7 18.2C43.7 8.1 33.9 0 22 0 10.1 0 0.3 8.1 0.3 18.2c0 8.9 7 16.5 17 18 0.6 0.1 1.5 0.4 1.7 1.1 0.2 0.6 0.1 1.6 0 2.2l-0.3 1.8c-0.1 0.4-0.4 1.8 1.6 0.9 2-0.8 10.6-6.2 14.5-10.7C40.6 26.5 43.7 22.6 43.7 18.2zM13.6 23.3H9c-0.4 0-0.8-0.3-0.8-0.8V12c0-0.4 0.3-0.8 0.8-0.8s0.8 0.3 0.8 0.8v9.7h3.8c0.4 0 0.8 0.3 0.8 0.8S14 23.3 13.6 23.3zM16.9 23.3c-0.4 0-0.8-0.3-0.8-0.8V12c0-0.4 0.3-0.8 0.8-0.8s0.8 0.3 0.8 0.8v10.5C17.7 22.9 17.3 23.3 16.9 23.3zM28.4 23.3h-0.1c-0.2 0-0.5-0.1-0.6-0.3l-5-7.1v6.6c0 0.4-0.3 0.8-0.8 0.8s-0.8-0.3-0.8-0.8V12c0-0.2 0.1-0.4 0.2-0.6 0.2-0.2 0.5-0.2 0.7-0.1l5 7v-6.5c0-0.4 0.3-0.8 0.8-0.8s0.8 0.3 0.8 0.8v10.6C29.2 22.9 28.8 23.3 28.4 23.3zM35.6 13.5h-3.9v3.2h3.9c0.4 0 0.8 0.3 0.8 0.8s-0.3 0.8-0.8 0.8h-3.9v3.4h3.9c0.4 0 0.8 0.3 0.8 0.8s-0.3 0.8-0.8 0.8H31c-0.4 0-0.8-0.3-0.8-0.8V12c0-0.4 0.3-0.8 0.8-0.8h4.7c0.4 0 0.8 0.3 0.8 0.8S36.1 13.5 35.6 13.5z"/></svg>
+                                </div>
+                                <span class="text-xs font-bold text-gray-700">LINE</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            document.getElementById('app-container').insertAdjacentHTML('beforeend', modalHtml);
+        }
+
+        function hideShareModal(event) {
+            if (event && event.target.id !== 'share-modal') {
+                return; // 確保只有點擊半透明背景時才會關閉
+            }
+            const modal = document.getElementById('share-modal');
+            if (modal) {
+                modal.remove();
+            }
+        }
+
+        async function copyShareText() {
+            try {
+                await navigator.clipboard.writeText(SHARE_TEXT);
+                alert("連結已複製！");
+            } catch (err) {
+                // 降級備案
+                const input = document.createElement('textarea');
+                input.value = SHARE_TEXT;
+                document.body.appendChild(input);
+                input.select();
+                document.execCommand('copy');
+                document.body.removeChild(input);
+                alert("連結已複製！");
+            }
+        }
+
+        // 自動下載圖鑑後，執行對應平台的分享開啟動作
+        async function autoDownloadAndShare(platform) {
+            const card = document.getElementById('result-card');
+            try {
+                // 等待一下確保圖示載入
+                await new Promise(r => setTimeout(r, 100));
+                const canvas = await html2canvas(card, { scale: 2, useCORS: true, backgroundColor: null });
+                const image = canvas.toDataURL("image/png");
+                
+                // 自動觸發下載圖鑑
+                const link = document.createElement('a');
+                link.download = `小怪獸圖鑑.png`;
+                link.href = image;
+                link.click();
+                
+                alert("已自動為您下載圖鑑圖片！\\n請在接下來的分享畫面中，將圖片附上貼文/訊息喔😉");
+            } catch (err) {
+                console.error("Auto download failed:", err);
+            }
+
+            // 開啟對應的分享連結
+            if (platform === 'fb') {
+                window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SHARE_URL)}`, '_blank');
+            } else if (platform === 'line') {
+                window.open(`https://line.me/R/msg/text/?${encodeURIComponent(SHARE_TEXT)}`, '_blank');
+            }
+        }
+
+        function shareToFB() {
+            autoDownloadAndShare('fb');
+        }
+
+        function shareToLine() {
+            autoDownloadAndShare('line');
+        }
+
+        // --- Start Application ---
+        window.addEventListener('DOMContentLoaded', init);
+
+    </script>
+</body>
+</html>
