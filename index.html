@@ -1,0 +1,736 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2566">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6d6d6d; -webkit-text-stroke: #6d6d6d}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0000ff; -webkit-text-stroke: #0000ff}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6b0001; -webkit-text-stroke: #6b0001}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #4d5055; -webkit-text-stroke: #4d5055}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #18702b; -webkit-text-stroke: #18702b}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000; min-height: 16.0px}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #fb0007; -webkit-text-stroke: #fb0007}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #093c94; -webkit-text-stroke: #093c94}
+    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #18702b; -webkit-text-stroke: #18702b; min-height: 16.0px}
+    p.p11 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0e6e6d; -webkit-text-stroke: #0e6e6d}
+    span.s1 {font-kerning: none; background-color: #ecf1f7}
+    span.s2 {font-kerning: none; color: #fb0007; background-color: #ecf1f7; -webkit-text-stroke: 0px #fb0007}
+    span.s3 {font-kerning: none; color: #2a2a2a; background-color: #ecf1f7; -webkit-text-stroke: 0px #2a2a2a}
+    span.s4 {font-kerning: none; color: #6b0001; background-color: #ecf1f7; -webkit-text-stroke: 0px #6b0001}
+    span.s5 {font-kerning: none; color: #000000; background-color: #ecf1f7; -webkit-text-stroke: 0px #000000}
+    span.s6 {font-kerning: none; color: #6f0ec3; background-color: #ecf1f7; -webkit-text-stroke: 0px #6f0ec3}
+    span.s7 {font-kerning: none; color: #18702b; background-color: #ecf1f7; -webkit-text-stroke: 0px #18702b}
+    span.s8 {font-kerning: none; color: #0e6e6d; background-color: #ecf1f7; -webkit-text-stroke: 0px #0e6e6d}
+    span.s9 {font-kerning: none; color: #a4450b; background-color: #ecf1f7; -webkit-text-stroke: 0px #a4450b}
+    span.s10 {font-kerning: none}
+    span.s11 {font-kerning: none; color: #0000ff; background-color: #ecf1f7; -webkit-text-stroke: 0px #0000ff}
+    span.s12 {font-kerning: none; color: #093c94; background-color: #ecf1f7; -webkit-text-stroke: 0px #093c94}
+    span.s13 {font-kerning: none; color: #137646; background-color: #ecf1f7; -webkit-text-stroke: 0px #137646}
+    span.s14 {font-kerning: none; color: #4d5055; background-color: #ecf1f7; -webkit-text-stroke: 0px #4d5055}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s4">html</span><span class="s5"> </span><span class="s2">lang</span><span class="s3">=</span><span class="s1">"zh-TW"</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Google Tag Manager --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s3">&gt;</span><span class="s1">(</span><span class="s6">function</span><span class="s1">(w,d,s,l,i){w[l]=w[l]||[];w[l].push({</span><span class="s7">'gtm.start'</span><span class="s1">:</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s6">new</span><span class="s1"> </span><span class="s8">Date</span><span class="s1">().getTime(),event:</span><span class="s7">'gtm.js'</span><span class="s1">});</span><span class="s6">var</span><span class="s1"> f=d.getElementsByTagName(s)[</span><span class="s9">0</span><span class="s1">],</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span>j=d.createElement(s),dl=l!=</span><span class="s7">'dataLayer'</span><span class="s1">?</span><span class="s7">'&amp;l='</span><span class="s1">+l:</span><span class="s7">''</span><span class="s1">;j.</span><span class="s6">async</span><span class="s1">=</span><span class="s6">true</span><span class="s1">;j.src=</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">'https://www.googletagmanager.com/gtm.js?id='</span><span class="s5">+i+dl;f.parentNode.insertBefore(j,f);</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">    </span>})(window,document,</span><span class="s1">'script'</span><span class="s5">,</span><span class="s1">'dataLayer'</span><span class="s5">,</span><span class="s1">'GTM-N8VL4XS'</span><span class="s5">);</span><span class="s3">&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- End Google Tag Manager --&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">meta</span><span class="s5"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s11">"UTF-8"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">meta</span><span class="s5"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s5"> </span><span class="s2">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">title</span><span class="s3">&gt;</span><span class="s1">測你家孩子是哪一種小怪獸？</span><span class="s3">&lt;/</span><span class="s4">title</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Tailwind CSS --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>tailwind.config = {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>theme: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>extend: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>colors: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>primary: </span><span class="s7">'#F05091'</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>secondary: </span><span class="s7">'#FAA0BE'</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>tertiary: </span><span class="s7">'#FFCDE1'</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>animation: {</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s1">'bounce-slow'</span><span class="s5">: </span><span class="s1">'bounce 3s infinite'</span><span class="s5">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s1">'pulse-fast'</span><span class="s5">: </span><span class="s1">'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite'</span><span class="s5">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s1">'fade-in'</span><span class="s5">: </span><span class="s1">'fadeIn 0.6s ease-out forwards'</span><span class="s5">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s1">'slide-up'</span><span class="s5">: </span><span class="s1">'slideUp 0.5s ease-out forwards'</span><span class="s5">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s1">'float'</span><span class="s5">: </span><span class="s1">'float 6s ease-in-out infinite'</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>keyframes: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>fadeIn: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s7">'0%'</span><span class="s1">: { opacity: </span><span class="s7">'0'</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s7">'100%'</span><span class="s1">: { opacity: </span><span class="s7">'1'</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>slideUp: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s7">'0%'</span><span class="s1">: { opacity: </span><span class="s7">'0'</span><span class="s1">, transform: </span><span class="s7">'translateY(20px)'</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s7">'100%'</span><span class="s1">: { opacity: </span><span class="s7">'1'</span><span class="s1">, transform: </span><span class="s7">'translateY(0)'</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>float: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s7">'0%, 100%'</span><span class="s1">: { transform: </span><span class="s7">'translateY(0)'</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s7">'50%'</span><span class="s1">: { transform: </span><span class="s7">'translateY(-15px)'</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- html2canvas for screenshot feature --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Phosphor Icons for UI elements --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/@phosphor-icons/web"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s6">@import</span><span class="s5"> </span><span class="s12">url</span><span class="s5">(</span><span class="s1">'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;display=swap'</span><span class="s5">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">body</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">font-family:</span><span class="s1"> </span><span class="s7">'Noto Sans TC'</span><span class="s1">, </span><span class="s12">sans-serif</span><span class="s1">;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">background-color:</span><span class="s5"> </span><span class="s12">#f3f4f6</span><span class="s5">; </span><span class="s1">/* Gray background for outside the iframe */</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">margin:</span><span class="s1"> </span><span class="s13">0</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">padding:</span><span class="s1"> </span><span class="s13">0</span><span class="s1">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">-webkit-tap-highlight-color:</span><span class="s5"> </span><span class="s12">transparent</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">#app-container</span><span class="s5"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">width:</span><span class="s1"> </span><span class="s13">100%</span><span class="s1">;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">max-width:</span><span class="s5"> </span><span class="s13">480px</span><span class="s5">; </span><span class="s1">/* Mobile optimal width */</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">margin:</span><span class="s1"> </span><span class="s13">0</span><span class="s1"> </span><span class="s12">auto</span><span class="s1">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s12">#fff</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">min-height:</span><span class="s1"> </span><span class="s13">100</span><span class="s12">dvh</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">position:</span><span class="s1"> </span><span class="s12">relative</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">box-shadow:</span><span class="s1"> </span><span class="s13">0</span><span class="s1"> </span><span class="s13">4px</span><span class="s1"> </span><span class="s13">6px</span><span class="s1"> </span><span class="s13">-1px</span><span class="s1"> </span><span class="s12">rgba(</span><span class="s13">0</span><span class="s1">, </span><span class="s13">0</span><span class="s1">, </span><span class="s13">0</span><span class="s1">, </span><span class="s13">0.1</span><span class="s12">)</span><span class="s1">, </span><span class="s13">0</span><span class="s1"> </span><span class="s13">2px</span><span class="s1"> </span><span class="s13">4px</span><span class="s1"> </span><span class="s13">-1px</span><span class="s1"> </span><span class="s12">rgba(</span><span class="s13">0</span><span class="s1">, </span><span class="s13">0</span><span class="s1">, </span><span class="s13">0</span><span class="s1">, </span><span class="s13">0.06</span><span class="s12">)</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">overflow-x:</span><span class="s1"> </span><span class="s12">hidden</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.hide-scrollbar::-webkit-scrollbar</span><span class="s5"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">display:</span><span class="s1"> </span><span class="s12">none</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.hide-scrollbar</span><span class="s5"> {</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">-ms-overflow-style:</span><span class="s5"> </span><span class="s12">none</span><span class="s5">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">scrollbar-width:</span><span class="s5"> </span><span class="s12">none</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.option-btn</span><span class="s5"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">transition:</span><span class="s1"> </span><span class="s12">all</span><span class="s1"> </span><span class="s13">0.2s</span><span class="s1"> </span><span class="s12">ease</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.option-btn:active</span><span class="s5"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">transform:</span><span class="s1"> </span><span class="s12">scale(</span><span class="s13">0.98</span><span class="s12">)</span><span class="s1">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s12">#FFCDE1</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">/* Card Background Pattern */</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.card-pattern</span><span class="s5"> {</span></p>
+<p class="p9"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">background-image:</span><span class="s5"> </span><span class="s1">radial-gradient(#FAA0BE</span><span class="s5"> </span><span class="s13">2px</span><span class="s5">, </span><span class="s1">transparent</span><span class="s5"> </span><span class="s13">2px</span><span class="s1">)</span><span class="s5">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-size:</span><span class="s5"> </span><span class="s13">20px</span><span class="s5"> </span><span class="s13">20px</span><span class="s5">;</span></p>
+<p class="p8"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-color:</span><span class="s5"> </span><span class="s12">#FFFCFD</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;</span><span class="s1">body</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Google Tag Manager (noscript) --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">noscript</span><span class="s3">&gt;&lt;</span><span class="s4">iframe</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://www.googletagmanager.com/ns.html?id=GTM-N8VL4XS"</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s2">height</span><span class="s3">=</span><span class="s1">"0"</span><span class="s5"> </span><span class="s2">width</span><span class="s3">=</span><span class="s1">"0"</span><span class="s5"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"display:none;visibility:hidden"</span><span class="s3">&gt;&lt;/</span><span class="s4">iframe</span><span class="s3">&gt;&lt;/</span><span class="s4">noscript</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- End Google Tag Manager (noscript) --&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"app-container"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex flex-col"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Dynamic Content Area --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"content-area"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex-grow flex flex-col items-center justify-center p-6 relative w-full h-full"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Rendered by JS --&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Sticky Footer Branding --&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"w-full text-center py-4 bg-white/90 backdrop-blur text-xs text-gray-500 flex flex-col items-center justify-center border-t border-tertiary/30 mt-auto"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex items-center gap-2 mb-1"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">img</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://premium-cdn.parenting.com.tw/files/upload/author-avatars/01JDRTYBQYZ4N4569H5P8YSZ2Z.png"</span><span class="s5"> </span><span class="s2">alt</span><span class="s3">=</span><span class="s1">"親子天下 Logo"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"h-6 w-auto object-contain rounded-full border border-gray-200"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s11">"font-medium text-gray-700"</span><span class="s3">&gt;</span><span class="s1">親子天下會員經營與訂閱中心</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">a</span><span class="s5"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://premium.parenting.com.tw/"</span><span class="s5"> </span><span class="s2">target</span><span class="s3">=</span><span class="s1">"_blank"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-primary hover:text-primary/80 transition-colors"</span><span class="s3">&gt;</span><span class="s5">premium.parenting.com.tw</span><span class="s3">&lt;/</span><span class="s4">a</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// --- Data Definitions ---</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">const</span><span class="s1"> questions = [</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>q: </span><span class="s7">"1. 準備出門穿鞋子時，他的反應是？"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>options: [</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"狂喊「不要出門！」拒絕。"</span><span class="s1">, type: </span><span class="s7">"no"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"拿著鞋跑滿場，給你追。"</span><span class="s1">, type: </span><span class="s7">"energy"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"搶去自己穿，穿反還生氣。"</span><span class="s1">, type: </span><span class="s7">"myself"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"乖乖坐好，等你幫忙穿。"</span><span class="s1">, type: </span><span class="s7">"angel"</span><span class="s1"> }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>]</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>q: </span><span class="s7">"2. 點心餅乾不小心斷成兩半時？"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>options: [</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"氣呼呼大喊：「不吃了！」"</span><span class="s1">, type: </span><span class="s7">"no"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"把碎餅乾當雪花撒滿地。"</span><span class="s1">, type: </span><span class="s7">"energy"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"堅持要「自己」把它黏回去。"</span><span class="s1">, type: </span><span class="s7">"myself"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"說「沒關係」並開心吃掉。"</span><span class="s1">, type: </span><span class="s7">"angel"</span><span class="s1"> }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>]</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>q: </span><span class="s1">"3. 準備收玩具，「時間到了」的時候？"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>options: [</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"大聲抗議：「還要玩！」"</span><span class="s1">, type: </span><span class="s7">"no"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"裝沒聽到，跑去玩別的。"</span><span class="s1">, type: </span><span class="s7">"energy"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"堅持自己用極慢速度收。"</span><span class="s1">, type: </span><span class="s7">"myself"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"主動幫忙把玩具放回箱子。"</span><span class="s1">, type: </span><span class="s7">"angel"</span><span class="s1"> }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>]</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>q: </span><span class="s7">"4. 到了該睡覺的熄燈時間？"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>options: [</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"瘋狂跳針：「不要睡覺！」"</span><span class="s1">, type: </span><span class="s7">"no"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"在床上翻滾跳躍當彈跳床。"</span><span class="s1">, type: </span><span class="s7">"energy"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"堅持自己特有的鋪床儀式。"</span><span class="s1">, type: </span><span class="s7">"myself"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"抱著小被被，安靜閉上眼。"</span><span class="s1">, type: </span><span class="s7">"angel"</span><span class="s1"> }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>]</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>q: </span><span class="s7">"5. 準備要坐上推車或安全座椅時？"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>options: [</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"死抓著邊緣，喊「不要坐！」"</span><span class="s1">, type: </span><span class="s7">"no"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"扭來扭去，不肯乖乖坐正。"</span><span class="s1">, type: </span><span class="s7">"energy"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"堅持自己扣，扣不到又生氣。"</span><span class="s1">, type: </span><span class="s7">"myself"</span><span class="s1"> },</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>{ text: </span><span class="s7">"乖乖坐好，讓你輕鬆扣緊。"</span><span class="s1">, type: </span><span class="s7">"angel"</span><span class="s1"> }</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>]</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">const</span><span class="s1"> monsters = {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">"no"</span><span class="s1">: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>name: </span><span class="s7">"【跳針不要不要獸】"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>image: </span><span class="s1">"https://i.ibb.co/Zp8qZbyq/image.png"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>specialMove: </span><span class="s7">"萬事皆「不要」，把 NO 當作口頭禪的防禦大師。"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>weakness: </span><span class="s7">"避開「好不好」的是非題，改給「A或B」的選擇題。"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>cute: </span><span class="s1">"正值自我意識萌芽期，未來絕對是有主見的小霸王。"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>color: </span><span class="s7">"text-red-500"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>bg: </span><span class="s7">"bg-red-100"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>courseCopy: </span><span class="s1">"面對狂說「不要」的孩子，硬碰硬只會兩敗俱傷。這堂課教你用正向教養建立界線，化解每一場親子角力！"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recTag: </span><span class="s7">"專屬教養進修推薦"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recImage: </span><span class="s1">"https://i.ibb.co/wZL7bKYR/image.jpg"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recTitle: </span><span class="s7">"SEL正向教養：&lt;br&gt;安定教養＋情緒教養雙課組合"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recSubtitle: </span><span class="s7">"親職教育專家羅寶鴻 ✕ 臨床心理師駱郁芬"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recCtaText: </span><span class="s7">"點擊享雙課優惠"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recLink: </span><span class="s1">"https://learning.parenting.com.tw/plans/selandpositiveparenting"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">"energy"</span><span class="s1">: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>name: </span><span class="s7">"【脫韁野馬衝刺獸】"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>image: </span><span class="s1">"https://i.ibb.co/LDdq22c9/image.png"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>specialMove: </span><span class="s7">"裝載無限核能，隨時準備百米衝刺。"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>weakness: </span><span class="s7">"白天需大量大肌肉活動徹底放電；外出務必牽緊。"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>cute: </span><span class="s1">"對世界充滿100%的熱情與好奇心，生命力旺盛。"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>color: </span><span class="s7">"text-yellow-500"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>bg: </span><span class="s7">"bg-yellow-100"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>courseCopy: </span><span class="s1">"家有無限體力的野馬寶寶？我們為您準備了全台精選的親子體驗活動！快帶孩子出遊盡情奔跑、徹底放電，晚上保證秒睡不夜醒！"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recTag: </span><span class="s7">"親子週末放電推薦"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recImage: </span><span class="s1">"https://i.ibb.co/DDNL8L0v/2-bn.png"</span><span class="s5">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recTitle: </span><span class="s1">"親子天下 Fun Life：&lt;br&gt;全台最優質親子體驗"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recSubtitle: </span><span class="s7">"親子出遊神器 ✕ 週末放電首選"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recCtaText: </span><span class="s7">"點我看免費票券"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recLink: </span><span class="s1">"https://premium.parenting.com.tw/ticketlist"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">"myself"</span><span class="s1">: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>name: </span><span class="s7">"【堅持自己來大師】"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>image: </span><span class="s1">"https://i.ibb.co/ch2spdkt/image.png"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>specialMove: </span><span class="s7">"高喊「我自己用！」，然後耗費十倍時間弄得一團糟。"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>weakness: </span><span class="s1">"提早出門留足時間給他「練習」，準備可搞砸的替代方案。"</span><span class="s5">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>cute: </span><span class="s1">"為了長大獨立而努力不懈，氣呼呼的小臉蛋最迷人。"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>color: </span><span class="s7">"text-green-600"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>bg: </span><span class="s7">"bg-green-100"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>courseCopy: </span><span class="s1">"孩子受挫崩潰時，正是培養情緒韌性的好時機。教你如何給予安定力量，接住他的挫折感！"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recTag: </span><span class="s7">"專屬教養進修推薦"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recImage: </span><span class="s1">"https://i.ibb.co/wZL7bKYR/image.jpg"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recTitle: </span><span class="s7">"SEL正向教養：&lt;br&gt;安定教養＋情緒教養雙課組合"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recSubtitle: </span><span class="s7">"親職教育專家羅寶鴻 ✕ 臨床心理師駱郁芬"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recCtaText: </span><span class="s7">"點擊享雙課優惠"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recLink: </span><span class="s1">"https://learning.parenting.com.tw/plans/selandpositiveparenting"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s7">"angel"</span><span class="s1">: {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>name: </span><span class="s7">"【溫暖貼心小天使】"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>image: </span><span class="s1">"https://i.ibb.co/Z1K51CpN/image.png"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>specialMove: </span><span class="s7">"極度隨和配合，用甜美乖巧的笑容瞬間融化大人的心。"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>weakness: </span><span class="s7">"太乖巧有時會隱藏真實需求，爸媽可多引導他表達意見。"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>cute: </span><span class="s1">"內心柔軟細膩，總是能敏銳察覺大人的情緒並給予安慰。"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>color: </span><span class="s7">"text-blue-500"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>bg: </span><span class="s7">"bg-blue-100"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>courseCopy: </span><span class="s1">"天使寶寶也需要被接住！引導孩子健康表達真實需求，建立真正的內在安全感與情緒防護網。"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recTag: </span><span class="s7">"專屬教養進修推薦"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recImage: </span><span class="s1">"https://i.ibb.co/wZL7bKYR/image.jpg"</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recTitle: </span><span class="s7">"SEL正向教養：&lt;br&gt;安定教養＋情緒教養雙課組合"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recSubtitle: </span><span class="s7">"親職教育專家羅寶鴻 ✕ 臨床心理師駱郁芬"</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>recCtaText: </span><span class="s7">"點擊享雙課優惠"</span><span class="s1">,</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>recLink: </span><span class="s1">"https://learning.parenting.com.tw/plans/selandpositiveparenting"</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// --- State Variables ---</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s6">let</span><span class="s5"> currentStep = -</span><span class="s9">1</span><span class="s5">; </span><span class="s1">// -1: Start, 0-4: Questions, 5: Loading, 6: Result</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">let</span><span class="s1"> scores = { no: </span><span class="s9">0</span><span class="s1">, energy: </span><span class="s9">0</span><span class="s1">, myself: </span><span class="s9">0</span><span class="s1">, angel: </span><span class="s9">0</span><span class="s1"> };</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">let</span><span class="s1"> answerHistory = [];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">let</span><span class="s1"> finalResultType = </span><span class="s7">""</span><span class="s1">;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// --- DOM Elements ---</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">const</span><span class="s1"> contentArea = document.getElementById(</span><span class="s7">'content-area'</span><span class="s1">);</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// --- Core Functions ---</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> init() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>renderStart();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> renderStart() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>contentArea.innerHTML = </span><span class="s7">`</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Decorative animated background specifically for start page --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="absolute inset-0 z-0 overflow-hidden bg-gradient-to-b from-[#FFF0F5] to-white rounded-b-[40px]"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute top-[-10%] left-[-20%] w-64 h-64 bg-tertiary rounded-full mix-blend-multiply filter blur-[50px] opacity-70 animate-pulse"&gt;&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute top-[20%] right-[-10%] w-48 h-48 bg-secondary rounded-full mix-blend-multiply filter blur-[40px] opacity-60 animate-pulse" style="animation-delay: 2s;"&gt;&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute bottom-[10%] left-[10%] w-56 h-56 bg-primary rounded-full mix-blend-multiply filter blur-[60px] opacity-15 animate-pulse" style="animation-delay: 4s;"&gt;&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Main Content --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="relative z-10 w-full h-full flex flex-col items-center justify-center px-2 py-4"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center animate-fade-in flex flex-col items-center w-full max-w-[340px]"&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Floating Monsters Illustration --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="relative w-40 h-40 mb-6 flex justify-center items-center mt-4"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- Inner circle background --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="absolute inset-0 bg-white rounded-full shadow-[0_8px_30px_rgb(240,80,145,0.15)] border-4 border-white"&gt;&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="text-[64px] z-10 animate-bounce-slow"&gt;👾&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Badge --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="inline-flex items-center gap-1 bg-white text-primary border border-primary/20 text-[11px] font-bold px-3 py-1 rounded-full mb-4 tracking-widest shadow-sm"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i class="ph-fill ph-sparkle"&gt;&lt;/i&gt; 親子天下專屬測驗</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Title --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h1 class="text-[28px] leading-[1.3] font-black text-gray-800 mb-5 tracking-wide"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>測你家孩子是&lt;br&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-[#ff7aab]"&gt;哪一種小怪獸？&lt;/span&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h1&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Description Card --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-white/80 backdrop-blur-sm border border-white shadow-[0_4px_20px_rgb(0,0,0,0.04)] rounded-2xl p-5 mb-8 w-full relative"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="absolute -top-3 -right-2 text-2xl rotate-12 drop-shadow-sm"&gt;✨&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-gray-600 text-[14px] leading-relaxed font-medium"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>每天都在崩潰邊緣？&lt;br&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>透過 5 個日常小情境，&lt;br&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>解密寶貝的專屬&lt;span class="text-primary font-bold"&gt;「怪獸圖鑑」&lt;/span&gt;！&lt;br&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>找出陪伴他們的終極教養解方😎</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- CTA Button --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="startQuiz()" class="w-full relative group cursor-pointer mb-3"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- Glow effect --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-full blur opacity-40 group-hover:opacity-70 transition duration-300"&gt;&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- Button body --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="relative w-full bg-gradient-to-r from-primary to-[#ff6b9e] text-white font-bold py-4 px-8 rounded-full shadow-lg transition-all transform group-active:scale-95 text-[17px] flex justify-center items-center gap-2 border border-white/20"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="tracking-widest"&gt;開始鑑定&lt;/span&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i class="ph-bold ph-arrow-right text-xl group-hover:translate-x-1 transition-transform"&gt;&lt;/i&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Social Proof --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-center gap-2 text-xs text-gray-400 font-medium"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="flex -space-x-2"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="w-5 h-5 rounded-full bg-blue-100 border border-white flex items-center justify-center text-[10px]"&gt;👩&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="w-5 h-5 rounded-full bg-green-100 border border-white flex items-center justify-center text-[10px]"&gt;👨&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="w-5 h-5 rounded-full bg-yellow-100 border border-white flex items-center justify-center text-[10px]"&gt;👵&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span&gt;已有 100+ 位爸媽完成測驗&lt;/span&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">            </span>`</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> startQuiz() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>currentStep = </span><span class="s9">0</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>scores = { no: </span><span class="s9">0</span><span class="s1">, energy: </span><span class="s9">0</span><span class="s1">, myself: </span><span class="s9">0</span><span class="s1">, angel: </span><span class="s9">0</span><span class="s1"> };</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>answerHistory = [];</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>renderQuestion();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> renderQuestion() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> qData = questions[currentStep];</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">// Randomize options to avoid pattern guessing</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> shuffledOptions = [...qData.options].sort(() =&gt; </span><span class="s8">Math</span><span class="s1">.random() - </span><span class="s9">0.5</span><span class="s1">);</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">let</span><span class="s1"> optionsHtml = shuffledOptions.map(opt =&gt; </span><span class="s7">`</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;button onclick="handleAnswer('</span><span class="s5">${opt.type}</span><span class="s1">')"<span class="Apple-converted-space"> </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>class="option-btn w-full text-left bg-white border-2 border-tertiary hover:border-primary text-gray-700 font-medium py-3 px-5 rounded-2xl shadow-sm mb-3 text-[15px] leading-relaxed flex items-center justify-between group"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span&gt;</span><span class="s5">${opt.text}</span><span class="s1">&lt;/span&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;i class="ph-bold ph-check text-white group-hover:text-primary transition-colors"&gt;&lt;/i&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">            </span>`</span><span class="s5">).join(</span><span class="s1">''</span><span class="s5">);</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>contentArea.innerHTML = </span><span class="s7">`</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="w-full animate-slide-up flex flex-col h-full justify-start pt-4"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-end mb-2 px-1"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="previousQuestion()" class="text-gray-400 hover:text-primary flex items-center gap-1 text-sm font-bold transition-colors cursor-pointer"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i class="ph-bold ph-caret-left"&gt;&lt;/i&gt; 上一題</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="text-primary font-bold text-sm tracking-widest"&gt;QUESTION </span><span class="s5">${currentStep + </span><span class="s9">1</span><span class="s5">}</span><span class="s1"> / </span><span class="s5">${questions.length}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Progress bar --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="w-full bg-tertiary/50 rounded-full h-2 mb-6"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-primary h-2 rounded-full transition-all duration-300" style="width: </span><span class="s5">${(currentStep / questions.length) * </span><span class="s9">100</span><span class="s5">}</span><span class="s1">%"&gt;&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="text-xl font-bold text-gray-800 mb-6 leading-relaxed"&gt;</span><span class="s5">${qData.q}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-grow flex flex-col justify-start w-full hide-scrollbar overflow-y-auto pb-8"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s5">${optionsHtml}</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">            </span>`</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> handleAnswer(type) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>answerHistory.push(type);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>scores[type]++;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>currentStep++;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">if</span><span class="s1"> (currentStep &lt; questions.length) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>renderQuestion();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s6">else</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>calculateResult();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> previousQuestion() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">if</span><span class="s1"> (currentStep &gt; </span><span class="s9">0</span><span class="s1">) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">const</span><span class="s1"> lastAnswer = answerHistory.pop();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">if</span><span class="s1"> (lastAnswer) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>scores[lastAnswer]--;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>currentStep--;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>renderQuestion();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s6">else</span><span class="s1"> </span><span class="s6">if</span><span class="s1"> (currentStep === </span><span class="s9">0</span><span class="s1">) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>init();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> calculateResult() {</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">// Find the highest score</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">let</span><span class="s1"> maxScore = -</span><span class="s9">1</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">let</span><span class="s1"> resultType = </span><span class="s7">"angel"</span><span class="s1">; </span><span class="s14">// default fallback</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">// Handle ties by picking the first max found</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">for</span><span class="s1"> (</span><span class="s6">const</span><span class="s1"> [type, score] </span><span class="s6">of</span><span class="s1"> </span><span class="s8">Object</span><span class="s1">.entries(scores)) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">if</span><span class="s1"> (score &gt; maxScore) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>maxScore = score;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>resultType = type;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>finalResultType = resultType;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>renderLoading();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> renderLoading() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>contentArea.innerHTML = </span><span class="s7">`</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="text-center flex flex-col items-center justify-center h-full animate-fade-in"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;i class="ph-duotone ph-magnifying-glass-plus text-primary text-6xl animate-pulse-fast mb-4"&gt;&lt;/i&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="text-lg font-bold text-gray-700 tracking-wider"&gt;正在比對怪獸圖鑑資料庫...&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="text-sm text-gray-500 mt-2"&gt;分析行為特徵中🔍&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">            </span>`</span><span class="s5">;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">// Simulate processing time</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>renderResult();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}, </span><span class="s9">1800</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> renderResult() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> monster = monsters[finalResultType];</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">// 觸發 GTM 自訂事件</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">if</span><span class="s1"> (window.dataLayer) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>window.dataLayer.push({</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s1">'event'</span><span class="s5">: </span><span class="s1">'ai tool_success'</span><span class="s5">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s7">'monster_type'</span><span class="s1">: monster.name</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>console.log(</span><span class="s1">"GTM Event pushed: ai tool_success"</span><span class="s5">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>contentArea.innerHTML = </span><span class="s7">`</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="w-full flex flex-col items-center animate-fade-in w-full pb-8 pt-4"&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Result Card (Target for Screenshot) --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div id="result-card" class="bg-white rounded-3xl overflow-hidden w-full max-w-[340px] shadow-[0_10px_40px_-15px_rgba(240,80,145,0.4)] border-4 border-primary relative flex flex-col"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Header --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-primary text-white text-center py-2 font-bold tracking-widest text-sm flex items-center justify-center gap-2"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i class="ph-fill ph-star"&gt;&lt;/i&gt; 專屬怪獸圖鑑卡 &lt;i class="ph-fill ph-star"&gt;&lt;/i&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Content --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="card-pattern p-6 flex-grow flex flex-col items-center"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="w-24 h-24 rounded-full </span><span class="s5">${monster.bg}</span><span class="s1"> flex items-center justify-center text-5xl mb-4 border-4 border-white shadow-lg z-10 relative overflow-hidden"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span></span><span class="s5">${monster.image ? </span><span class="s1">`&lt;img src="</span><span class="s5">${monster.image}</span><span class="s1">" alt="</span><span class="s5">${monster.name}</span><span class="s1">" class="w-full h-full object-contain bg-white scale-110"&gt;`</span><span class="s5"> : monster.icon}</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="text-xl font-black text-gray-800 mb-1 text-center w-full"&gt;</span><span class="s5">${monster.name}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="bg-white/80 backdrop-blur rounded-xl p-4 mt-4 w-full border border-tertiary shadow-sm text-left"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="mb-3"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div class="text-xs text-primary font-bold flex items-center gap-1 mb-1"&gt;&lt;i class="ph-fill ph-sword"&gt;&lt;/i&gt; 招牌絕招&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div class="text-[13px] text-gray-700 leading-relaxed font-medium"&gt;</span><span class="s5">${monster.specialMove}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="mb-3"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div class="text-xs text-blue-500 font-bold flex items-center gap-1 mb-1"&gt;&lt;i class="ph-fill ph-shield-check"&gt;&lt;/i&gt; 教養解方&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div class="text-[13px] text-gray-700 leading-relaxed font-medium"&gt;</span><span class="s5">${monster.weakness}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div class="text-xs text-orange-400 font-bold flex items-center gap-1 mb-1"&gt;&lt;i class="ph-fill ph-heart"&gt;&lt;/i&gt; 可愛之處&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div class="text-[13px] text-gray-700 leading-relaxed font-medium"&gt;</span><span class="s5">${monster.cute}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Card Footer --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-gray-50 py-2 px-4 text-[10px] text-gray-400 text-center border-t border-gray-100 flex justify-between items-center"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span&gt;測測你的孩子是哪種小怪獸&lt;/span&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;img src="Premium LOGO.png" onerror="this.onerror=null; this.src='https://premium-cdn.parenting.com.tw/files/upload/author-avatars/01JDRTYBQYZ4N4569H5P8YSZ2Z.png';" alt="親子天下 Premium" class="h-4 w-auto object-contain"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Course Recommendation Block (Dynamic) --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="w-full max-w-[340px] bg-gradient-to-br from-[#FFF0F5] to-white border border-primary/20 rounded-2xl p-4 mt-5 shadow-sm flex flex-col items-center"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="text-[11px] font-bold text-primary mb-2 flex items-center gap-1 tracking-widest"&gt;&lt;i class="ph-fill ph-book-open"&gt;&lt;/i&gt; </span><span class="s5">${monster.recTag}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- 推薦 Banner 圖 --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;img src="</span><span class="s5">${monster.recImage}</span><span class="s1">" onerror="this.onerror=null; this.src='</span><span class="s5">${monster.recImage.replace(</span><span class="s1">'.jpg'</span><span class="s5">,</span><span class="s1">'.png'</span><span class="s5">)}</span><span class="s1">';" alt="</span><span class="s5">${monster.recTitle.replace(</span><span class="s4">/&lt;[^&gt;]+&gt;/</span><span class="s6">g</span><span class="s5">, </span><span class="s1">''</span><span class="s5">)}</span><span class="s1">" class="w-11/12 mx-auto h-auto object-contain rounded-lg mb-3 shadow-sm border border-gray-100"&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- 深粉色標題 --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="text-[15px] font-black text-[#D81B60] mb-1 text-center leading-snug"&gt;</span><span class="s5">${monster.recTitle}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- 專家名稱 / 副標題 --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="text-[12px] font-bold text-gray-500 mb-2 text-center"&gt;</span><span class="s5">${monster.recSubtitle}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- 客製化推薦文案 --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[13px] text-gray-600 mb-4 text-center leading-relaxed font-medium"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s5">${monster.courseCopy}</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;a href="</span><span class="s5">${monster.recLink}</span><span class="s1">" target="_blank" class="w-full bg-primary/10 hover:bg-primary/20 text-primary font-bold py-2.5 px-4 rounded-xl text-[14px] transition-colors flex items-center justify-center gap-1.5 border border-primary/20 active:scale-[0.98]"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span></span><span class="s5">${monster.recCtaText}</span><span class="s1"> &lt;i class="ph-bold ph-caret-right text-lg"&gt;&lt;/i&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Action Buttons --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex gap-3 mt-5 w-full max-w-[340px]" id="action-buttons"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- 將儲存按鈕改為次要顏色 --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="downloadCard()" class="flex-1 bg-secondary text-white py-3 rounded-full font-bold flex justify-center items-center gap-2 hover:bg-secondary/90 active:scale-95 transition-all shadow-md"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i class="ph-bold ph-download-simple text-lg"&gt;&lt;/i&gt; 儲存圖鑑</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- 將分享按鈕改為最顯眼的漸層亮粉色與發暈陰影 --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="showShareModal()" class="flex-1 bg-gradient-to-r from-[#F05091] to-[#ff4785] text-white py-3 rounded-full font-bold flex justify-center items-center gap-2 hover:opacity-90 active:scale-95 transition-all shadow-[0_4px_15px_rgba(240,80,145,0.4)]"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i class="ph-bold ph-share-network text-lg"&gt;&lt;/i&gt; 分享結果</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="init()" class="mt-5 text-sm text-gray-400 underline underline-offset-4 hover:text-gray-600 transition-colors"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>重新測驗</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">            </span>`</span><span class="s5">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">async</span><span class="s1"> </span><span class="s6">function</span><span class="s1"> downloadCard() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> card = document.getElementById(</span><span class="s7">'result-card'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> btns = document.getElementById(</span><span class="s7">'action-buttons'</span><span class="s1">);</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">// Visual feedback</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> originalBtnHtml = btns.innerHTML;</span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">            </span>btns.innerHTML = </span><span class="s1">`&lt;div class="w-full text-center text-primary font-bold py-3"&gt;&lt;i class="ph-bold ph-spinner animate-spin inline-block"&gt;&lt;/i&gt; 正在產生圖片...&lt;/div&gt;`</span><span class="s5">;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">try</span><span class="s1"> {</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">// Wait a bit to ensure fonts/layout are ready</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">await</span><span class="s1"> </span><span class="s6">new</span><span class="s1"> </span><span class="s8">Promise</span><span class="s1">(r =&gt; setTimeout(r, </span><span class="s9">100</span><span class="s1">));</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">const</span><span class="s1"> canvas = </span><span class="s6">await</span><span class="s1"> html2canvas(card, {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>scale: </span><span class="s9">2</span><span class="s1">, </span><span class="s14">// High resolution</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>useCORS: </span><span class="s6">true</span><span class="s1">,</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                    </span>backgroundColor: </span><span class="s6">null</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">const</span><span class="s1"> image = canvas.toDataURL(</span><span class="s7">"image/png"</span><span class="s1">);</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">// Create download link</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">const</span><span class="s1"> link = document.createElement(</span><span class="s7">'a'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>link.download = </span><span class="s7">`小怪獸圖鑑-</span><span class="s1">${finalResultType}</span><span class="s7">.png`</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>link.href = image;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>link.click();</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s6">catch</span><span class="s1"> (err) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>console.error(</span><span class="s7">"Screenshot failed:"</span><span class="s1">, err);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>alert(</span><span class="s7">"圖片儲存失敗，請嘗試直接截圖畫面喔！"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s6">finally</span><span class="s1"> {</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">// Restore buttons</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>btns.innerHTML = originalBtnHtml;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// --- Share Functions ---</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s6">const</span><span class="s5"> </span><span class="s8">SHARE_URL</span><span class="s5"> = </span><span class="s1">"https://site.parenting.com.tw/home/terribletwo-2095"</span><span class="s5">;</span></p>
+<p class="p11"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s6">const</span><span class="s5"> </span><span class="s1">SHARE_TEXT</span><span class="s5"> = </span><span class="s7">"測你家孩子是哪一種小怪獸？⏩ "</span><span class="s5"> + </span><span class="s1">SHARE_URL</span><span class="s5">;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> showShareModal() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> monster = monsters[finalResultType];</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> modalHtml = </span><span class="s7">`</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div id="share-modal" class="fixed inset-0 z-50 flex items-end justify-center bg-black/60 transition-opacity animate-fade-in" onclick="hideShareModal(event)"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white w-full max-w-[480px] rounded-t-3xl p-6 pt-8 flex flex-col gap-2 animate-slide-up relative" onclick="event.stopPropagation()"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Close handle --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute top-3 left-1/2 -translate-x-1/2 w-12 h-1.5 bg-gray-300 rounded-full cursor-pointer" onclick="hideShareModal()"&gt;&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- X Close Button (右上角打叉按鈕) --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="hideShareModal()" class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-500 rounded-full hover:bg-gray-200 hover:text-gray-700 transition-colors z-10"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i class="ph-bold ph-x text-lg"&gt;&lt;/i&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Summary Card (Mini version of result card) --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-white rounded-2xl overflow-hidden w-full max-w-[260px] mx-auto shadow-md border-2 border-primary relative flex flex-col mb-2 mt-2"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="bg-primary text-white text-center py-1.5 font-bold tracking-widest text-[11px] flex items-center justify-center gap-1"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i class="ph-fill ph-star"&gt;&lt;/i&gt; 專屬怪獸圖鑑卡 &lt;i class="ph-fill ph-star"&gt;&lt;/i&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="card-pattern p-4 flex-grow flex flex-col items-center"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="w-16 h-16 rounded-full </span><span class="s5">${monster.bg}</span><span class="s1"> flex items-center justify-center text-3xl mb-2 border-2 border-white shadow-sm z-10 relative overflow-hidden"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                     </span></span><span class="s5">${monster.image ? </span><span class="s1">`&lt;img src="</span><span class="s5">${monster.image}</span><span class="s1">" class="w-full h-full object-contain bg-white scale-110"&gt;`</span><span class="s5"> : monster.icon}</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="text-[17px] font-black text-gray-800 mb-1 text-center w-full"&gt;</span><span class="s5">${monster.name}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                                </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="bg-white/80 backdrop-blur rounded-xl p-3 mt-2 w-full border border-tertiary shadow-sm text-left space-y-2.5"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;div class="text-[11px] text-primary font-bold flex items-center gap-1 mb-0.5"&gt;&lt;i class="ph-fill ph-sword"&gt;&lt;/i&gt; 招牌絕招&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;div class="text-[12px] text-gray-700 leading-snug font-medium"&gt;</span><span class="s5">${monster.specialMove}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;div class="text-[11px] text-blue-500 font-bold flex items-center gap-1 mb-0.5"&gt;&lt;i class="ph-fill ph-shield-check"&gt;&lt;/i&gt; 教養解方&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;div class="text-[12px] text-gray-700 leading-snug font-medium"&gt;</span><span class="s5">${monster.weakness}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;div class="text-[11px] text-orange-400 font-bold flex items-center gap-1 mb-0.5"&gt;&lt;i class="ph-fill ph-heart"&gt;&lt;/i&gt; 可愛之處&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;div class="text-[12px] text-gray-700 leading-snug font-medium"&gt;</span><span class="s5">${monster.cute}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Share Buttons (Removed IG, Centered and Spaced) --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex justify-center items-center gap-6 px-1 py-4"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- Copy Link --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="copyShareText()" class="flex flex-col items-center gap-2 group"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="w-[56px] h-[56px] bg-gray-100 rounded-[16px] flex items-center justify-center group-hover:bg-gray-200 transition shadow-sm"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;svg class="w-7 h-7 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"&gt;&lt;/path&gt;&lt;/svg&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xs font-bold text-gray-700"&gt;複製連結&lt;/span&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- Facebook --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="shareToFB()" class="flex flex-col items-center gap-2 group"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="w-[56px] h-[56px] bg-[#1877F2] rounded-[16px] flex items-center justify-center group-hover:bg-[#166fe5] transition shadow-sm"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24"&gt;&lt;path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/&gt;&lt;/svg&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xs font-bold text-gray-700"&gt;Facebook&lt;/span&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p10"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- LINE --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="shareToLine()" class="flex flex-col items-center gap-2 group"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="w-[56px] h-[56px] bg-[#00C300] rounded-[16px] flex items-center justify-center group-hover:bg-[#00b300] transition shadow-sm"&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;!-- Updated cleaner LINE SVG icon --&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;svg class="w-9 h-9 text-white" viewBox="0 0 44 44" fill="currentColor"&gt;&lt;path d="M43.7 18.2C43.7 8.1 33.9 0 22 0 10.1 0 0.3 8.1 0.3 18.2c0 8.9 7 16.5 17 18 0.6 0.1 1.5 0.4 1.7 1.1 0.2 0.6 0.1 1.6 0 2.2l-0.3 1.8c-0.1 0.4-0.4 1.8 1.6 0.9 2-0.8 10.6-6.2 14.5-10.7C40.6 26.5 43.7 22.6 43.7 18.2zM13.6 23.3H9c-0.4 0-0.8-0.3-0.8-0.8V12c0-0.4 0.3-0.8 0.8-0.8s0.8 0.3 0.8 0.8v9.7h3.8c0.4 0 0.8 0.3 0.8 0.8S14 23.3 13.6 23.3zM16.9 23.3c-0.4 0-0.8-0.3-0.8-0.8V12c0-0.4 0.3-0.8 0.8-0.8s0.8 0.3 0.8 0.8v10.5C17.7 22.9 17.3 23.3 16.9 23.3zM28.4 23.3h-0.1c-0.2 0-0.5-0.1-0.6-0.3l-5-7.1v6.6c0 0.4-0.3 0.8-0.8 0.8s-0.8-0.3-0.8-0.8V12c0-0.2 0.1-0.4 0.2-0.6 0.2-0.2 0.5-0.2 0.7-0.1l5 7v-6.5c0-0.4 0.3-0.8 0.8-0.8s0.8 0.3 0.8 0.8v10.6C29.2 22.9 28.8 23.3 28.4 23.3zM35.6 13.5h-3.9v3.2h3.9c0.4 0 0.8 0.3 0.8 0.8s-0.3 0.8-0.8 0.8h-3.9v3.4h3.9c0.4 0 0.8 0.3 0.8 0.8s-0.3 0.8-0.8 0.8H31c-0.4 0-0.8-0.3-0.8-0.8V12c0-0.4 0.3-0.8 0.8-0.8h4.7c0.4 0 0.8 0.3 0.8 0.8S36.1 13.5 35.6 13.5z"/&gt;&lt;/svg&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xs font-bold text-gray-700"&gt;LINE&lt;/span&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p6"><span class="s1"><span class="Apple-converted-space">            </span>`</span><span class="s5">;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById(</span><span class="s7">'app-container'</span><span class="s1">).insertAdjacentHTML(</span><span class="s7">'beforeend'</span><span class="s1">, modalHtml);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> hideShareModal(event) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">if</span><span class="s1"> (event &amp;&amp; event.target.id !== </span><span class="s7">'share-modal'</span><span class="s1">) {</span></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s6">return</span><span class="s5">; </span><span class="s1">// 確保只有點擊半透明背景時才會關閉</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> modal = document.getElementById(</span><span class="s7">'share-modal'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">if</span><span class="s1"> (modal) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>modal.remove();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">async</span><span class="s1"> </span><span class="s6">function</span><span class="s1"> copyShareText() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">try</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">await</span><span class="s1"> navigator.clipboard.writeText(</span><span class="s8">SHARE_TEXT</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>alert(</span><span class="s7">"連結已複製！"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s6">catch</span><span class="s1"> (err) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s14">// 降級備案</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">const</span><span class="s1"> input = document.createElement(</span><span class="s7">'textarea'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>input.value = </span><span class="s8">SHARE_TEXT</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>document.body.appendChild(input);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>input.select();</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>document.execCommand(</span><span class="s7">'copy'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>document.body.removeChild(input);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>alert(</span><span class="s7">"連結已複製！"</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// 自動下載圖鑑後，執行對應平台的分享開啟動作</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">async</span><span class="s1"> </span><span class="s6">function</span><span class="s1"> autoDownloadAndShare(platform) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">const</span><span class="s1"> card = document.getElementById(</span><span class="s7">'result-card'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">try</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s14">// 等待一下確保圖示載入</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">await</span><span class="s1"> </span><span class="s6">new</span><span class="s1"> </span><span class="s8">Promise</span><span class="s1">(r =&gt; setTimeout(r, </span><span class="s9">100</span><span class="s1">));</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">const</span><span class="s1"> canvas = </span><span class="s6">await</span><span class="s1"> html2canvas(card, { scale: </span><span class="s9">2</span><span class="s1">, useCORS: </span><span class="s6">true</span><span class="s1">, backgroundColor: </span><span class="s6">null</span><span class="s1"> });</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">const</span><span class="s1"> image = canvas.toDataURL(</span><span class="s7">"image/png"</span><span class="s1">);</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s14">// 自動觸發下載圖鑑</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s6">const</span><span class="s1"> link = document.createElement(</span><span class="s7">'a'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>link.download = </span><span class="s7">`小怪獸圖鑑.png`</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>link.href = image;</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>link.click();</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p6"><span class="s5"><span class="Apple-converted-space">                </span>alert(</span><span class="s1">"已自動為您下載圖鑑圖片！\\n請在接下來的分享畫面中，將圖片附上貼文/訊息喔😉"</span><span class="s5">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s6">catch</span><span class="s1"> (err) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>console.error(</span><span class="s7">"Auto download failed:"</span><span class="s1">, err);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s14">// 開啟對應的分享連結</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s6">if</span><span class="s1"> (platform === </span><span class="s7">'fb'</span><span class="s1">) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>window.open(</span><span class="s7">`https://www.facebook.com/sharer/sharer.php?u=</span><span class="s1">${encodeURIComponent(</span><span class="s8">SHARE_URL</span><span class="s1">)}</span><span class="s7">`</span><span class="s1">, </span><span class="s7">'_blank'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>} </span><span class="s6">else</span><span class="s1"> </span><span class="s6">if</span><span class="s1"> (platform === </span><span class="s7">'line'</span><span class="s1">) {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">                </span>window.open(</span><span class="s7">`https://line.me/R/msg/text/?</span><span class="s1">${encodeURIComponent(</span><span class="s8">SHARE_TEXT</span><span class="s1">)}</span><span class="s7">`</span><span class="s1">, </span><span class="s7">'_blank'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> shareToFB() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>autoDownloadAndShare(</span><span class="s7">'fb'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">function</span><span class="s1"> shareToLine() {</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span>autoDownloadAndShare(</span><span class="s7">'line'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p4"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">// --- Start Application ---</span></p>
+<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>window.addEventListener(</span><span class="s7">'DOMContentLoaded'</span><span class="s1">, init);</span></p>
+<p class="p7"><span class="s10"></span><br></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+</body>
+</html>
